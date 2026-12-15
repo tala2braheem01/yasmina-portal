@@ -1,5 +1,5 @@
 # Yasmina Property Insurance Portal
-
+GitHub Repository: https://github.com/tala2braheem01/yasmina-portal
 ## About the Project
 
 This project is a small web application built for a real estate agency to help its agents manage property insurance policies.
@@ -53,7 +53,7 @@ Follow these steps to run the project locally.
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone  https://github.com/tala2braheem01/yasmina-portal
 cd yasmina-portal
 ```
 
