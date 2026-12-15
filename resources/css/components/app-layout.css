@@ -1,0 +1,248 @@
+.app-layout {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+
+.topbar {
+    min-height: 85px;
+    padding: 12px 40px;
+    background-color: var(--color-surface);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.brand-logo {
+    display: block;
+    width: 190px;
+    height: 60px;
+    object-fit: contain;
+}
+
+
+.user-area {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+
+.user-avatar {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--color-avatar-background);
+    color: var(--yasmina-primary);
+
+    border-radius: 50%;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.user-info strong {
+    color: var(--color-text);
+    font-size: 15px;
+    font-weight: 650;
+    font-family: var(--font-sans);
+}
+
+.user-role {
+    padding: 4px 11px;
+
+    color: var(--yasmina-primary);
+
+    font-size: 11px;
+    font-weight: 600;
+    font-family: var(--font-sans);
+
+    text-transform: capitalize;
+}
+
+.logout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+
+    background-color: var(--color-surface);
+    color: var(--color-text);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    color: var(--yasmina-primary);
+    border-color: var(--yasmina-primary);
+}
+
+
+
+.navigation {
+    min-height: 58px;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 32px;
+
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.nav-link {
+    height: 58px;
+    padding: 0 4px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    font-weight: 500;
+
+    border-bottom: 3px solid transparent;
+}
+
+.nav-link:hover {
+    color: var(--yasmina-primary);
+}
+
+.nav-link.active {
+    color: var(--yasmina-primary);
+    border-bottom-color: var(--yasmina-primary);
+    font-weight: 700;
+}
+
+.nav-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    color: inherit;
+}
+
+
+.main-content {
+    flex: 1;
+    width: 100%;
+    padding: 32px 40px;
+}
+
+
+.footer {
+    padding: 20px 32px;
+
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    text-align: center;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .topbar {
+        padding: 12px 20px;
+    }
+
+    .brand-logo {
+        width: 150px;
+        height: 50px;
+    }
+
+    .user-area {
+        gap: 12px;
+    }
+
+    .navigation {
+        padding: 0 20px;
+        gap: 22px;
+        overflow-x: auto;
+    }
+
+    .main-content {
+        padding: 24px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .topbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .brand-logo {
+        width: 125px;
+        height: 45px;
+    }
+
+    .user-area {
+        gap: 10px;
+    }
+
+    .user-info strong {
+        font-size: 12px;
+    }
+
+    .logout-btn {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .navigation {
+        gap: 18px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .main-content {
+        padding: 20px 15px;
+    }
+
+    .footer {
+        padding: 15px;
+    }
+}
+
+.language-btn {
+    padding: 10px 14px;
+    background-color: var(--color-surface);
+    color: var(--yasmina-primary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.language-btn:hover {
+    border-color: var(--yasmina-primary);
+}

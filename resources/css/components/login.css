@@ -1,0 +1,122 @@
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: var(--color-background);
+}
+
+
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--color-surface);
+    padding: 40px;
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    box-shadow: var(--shadow-md);
+}
+
+
+.login-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.login-logo {
+    width: 190px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.login-brand p {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-heading h1 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: var(--color-text);
+}
+
+.login-heading p {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+}
+
+.login-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.login-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.login-field .form-input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.login-btn {
+    width: 100%;
+    margin-top: 5px;
+    padding: 12px;
+}
+
+.login-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+.login-error {
+    color: var(--color-danger);
+    background: var(--color-error-background);
+    border: 1px solid var(--color-error-border);
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.login-footer {
+    text-align: center;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-border);
+}
+.login-language {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 28px 22px;
+    }
+
+    .login-heading h1 {
+        font-size: 22px;
+    }
+}

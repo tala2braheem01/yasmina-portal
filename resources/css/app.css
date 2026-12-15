@@ -1,0 +1,194 @@
+
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+:root {
+    --yasmina-primary: #14B48D;
+    --yasmina-primary-hover: #119B79;
+    --yasmina-primary-light: #E8F7F2;
+    --yasmina-focus-ring: rgba(20, 180, 141, 0.12);
+
+    --color-avatar-background: #E8F7F2;
+    --color-background: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-disabled-background: #F4F4F5;
+
+    --color-text: #09090B;
+    --color-text-secondary: #94949e;
+    --color-text-light: #A1A1AA;
+
+    --color-border: #E4E4E7;
+
+    --color-success: #16A34A;
+    --color-warning: #F59E0B;
+    --color-danger: #DC2626;
+    --color-warning-text: #B45309;
+    --color-error-text: #991B1B;
+
+    --color-success-background: #F0FDF4;
+    --color-success-border: #BBF7D0;
+    --color-success-light: #DCFCE7;
+
+    --color-warning-background: #FFFBEB;
+    --color-warning-border: #FDE68A;
+    --color-warning-light: #FEF3C7;
+
+    --color-error-background: #FEF2F2;
+    --color-error-border: #FECACA;
+
+    --color-neutral-badge-background: #F4F4F5;
+    --color-neutral-badge-text: #52525B;
+
+    --radius: 10px;
+    --radius-lg: 14px;
+
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-text);
+    margin-top: 0;
+}
+
+p {
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--yasmina-primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--yasmina-primary-hover);
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background-color: var(--yasmina-primary);
+    color: var(--color-surface);
+    border: 1px solid var(--yasmina-primary);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--yasmina-primary-hover);
+    border-color: var(--yasmina-primary-hover);
+}
+
+.btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    border-color: var(--yasmina-primary);
+    color: var(--yasmina-primary);
+}
+
+.form-input {
+    width: 100%;
+    padding: 11px 12px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input::placeholder {
+    color: var(--color-text-light);
+}
+
+.form-input:focus {
+    border-color: var(--yasmina-primary);
+    box-shadow: 0 0 0 3px var(--yasmina-focus-ring);
+}
+
+.form-input:disabled {
+    background-color: var(--color-disabled-background);
+    cursor: not-allowed;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--color-text);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    box-shadow: var(--shadow);
+}
+
+@media (max-width: 640px) {
+    .card {
+        padding: 16px;
+    }
+}

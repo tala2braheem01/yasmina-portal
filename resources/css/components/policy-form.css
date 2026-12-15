@@ -1,0 +1,264 @@
+.policy-form-page {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+.policy-form-header {
+    background: linear-gradient(
+        135deg,
+        var(--yasmina-primary),
+        var(--yasmina-primary-hover)
+    );
+    color: var(--color-surface);
+    padding: 35px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+}
+
+.policy-form-header .page-subtitle {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.policy-form-header h1 {
+    color: var(--color-surface);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.policy-form-header p:last-child {
+    color: var(--color-surface);
+    opacity: 0.9;
+    margin: 0;
+}
+
+.form-section {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: var(--color-text-secondary);
+    font-size: 14px;
+}
+
+.offer-label {
+    background: var(--yasmina-primary-light);
+    color: var(--yasmina-primary);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+.selected-offer {
+    border-left: 4px solid var(--yasmina-primary);
+}
+
+.offer-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.offer-summary div {
+    flex: 1 1 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.offer-summary span {
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+.offer-summary strong {
+    font-size: 16px;
+    color: var(--color-text);
+    text-transform: capitalize;
+}
+
+
+
+.form-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.form-field {
+    flex: 1 1 280px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.form-field .form-input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-field select {
+    cursor: pointer;
+}
+
+.field-error {
+    color: var(--color-danger);
+    font-size: 12px;
+    margin: 0;
+}
+
+.address-lookup {
+    display: flex;
+    align-items: flex-end;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.address-lookup .form-field {
+    flex: 1 1 300px;
+}
+
+.lookup-btn {
+    min-width: 155px;
+    height: 42px;
+    flex-shrink: 0;
+}
+
+.address-error {
+    margin-bottom: 20px;
+}
+
+.address-fields {
+    margin-top: 15px;
+}
+
+
+.cost-errors {
+    margin-top: 20px;
+}
+
+.cost-errors p + p {
+    margin-top: 5px;
+}
+
+
+
+.terms-group {
+    margin-top: 25px;
+    padding: 18px;
+    background: var(--color-background);
+    border-radius: 8px;
+}
+
+.terms-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.terms-label input {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--yasmina-primary);
+    cursor: pointer;
+}
+
+.terms-group .field-error {
+    margin-top: 10px;
+}
+
+.form-error {
+    background: var(--color-error-background);
+    color: var(--color-danger);
+    border: 1px solid var(--color-error-border);
+    border-radius: 8px;
+    padding: 15px 18px;
+    margin-bottom: 20px;
+}
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.submit-btn {
+    min-width: 180px;
+}
+
+.form-actions button:disabled,
+.lookup-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+
+@media (max-width: 600px) {
+    .policy-form-header {
+        padding: 25px 20px;
+    }
+
+    .policy-form-header h1 {
+        font-size: 23px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .address-lookup {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .lookup-btn {
+        width: 100%;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+}

@@ -1,0 +1,147 @@
+.dashboard {
+    padding: 10px 0;
+}
+
+
+.welcome {
+    background:  var(--yasmina-primary);
+    color: var(--color-surface);
+    border-radius: 16px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.welcome .title {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.welcome h1 {
+    color: var(--color-surface);
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.welcome p {
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.welcome .role {
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--color-surface);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 20px;
+    padding: 9px 17px;
+    font-size: 13px;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+
+.dashboard h2 {
+    color: var(--color-text);
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.action-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.action-card {
+    flex: 30px;
+    background: var(--color-surface);
+    padding: 25px;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+
+.action-card:hover {
+    transform: translateY(-3px);
+}
+
+
+
+.action-icon {
+    background: var(--yasmina-primary-light);
+    color: var(--yasmina-primary);
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+
+.action-card h3 {
+    color: var(--color-text);
+    margin: 20px 0 10px;
+    font-size: 18px;
+}
+
+.action-card p {
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+    min-height: 48px;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.action-card button {
+    background: var(--yasmina-primary);
+    color: var(--color-surface);
+    border: none;
+    padding: 11px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 185px;
+    height: 54px;
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.button-arrow {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.action-card button:hover {
+    background: var(--yasmina-primary-hover);
+}
+
+
+@media (max-width: 600px) {
+    .welcome {
+        padding: 24px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+
+}

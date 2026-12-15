@@ -1,0 +1,291 @@
+.policies-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.policies-header {
+    background: linear-gradient(
+        135deg,
+        var(--yasmina-primary),
+        var(--yasmina-primary-hover)
+    );
+    color: var(--color-surface);
+    padding: 35px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+}
+
+.policies-header .policies-sub {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.policies-header h1 {
+    color: var(--color-surface);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.policies-header p:last-child {
+    color: var(--color-surface);
+    opacity: 0.9;
+    font-size: 16px;
+    margin: 0;
+}
+
+
+.policies-content {
+    padding: 30px;
+}
+
+.policies-title {
+    margin-bottom: 25px;
+}
+
+.policies-title h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.policies-title p {
+    color: var(--color-text-secondary);
+}
+
+
+
+.filters-form {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.filter-group {
+    flex: 1 1 10px;
+    min-width: 0;
+    margin: 0;
+}
+
+.search-group {
+    flex: 2 1 50px;
+}
+
+.filter-group .form-input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 8px;
+}
+
+.search-btn {
+    min-width: 110px;
+    height: 42px;
+    flex-shrink: 0;
+}
+
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.policies-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.policies-table th {
+    background: var(--color-background);
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: 13px;
+    padding: 16px;
+    border-bottom: 1px solid var(--color-border);
+    white-space: nowrap;
+}
+
+.policies-table td {
+    padding: 17px 16px;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 14px;
+    color: var(--color-text);
+}
+
+.policies-table tbody tr:hover {
+    background: var(--yasmina-primary-light);
+}
+
+.policy-id {
+    font-weight: 600;
+}
+
+.customer-name {
+    font-weight: 500;
+    min-width: 150px;
+}
+
+.provider-name {
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.premium-value {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.created-date {
+    min-width: 170px;
+    color: var(--color-text-secondary) !important;
+    font-size: 12px !important;
+}
+
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.status-active {
+    background: var(--color-success-light);
+    color: var(--color-success);
+}
+
+.status-pending {
+    background: var(--color-warning-light);
+    color: var(--color-warning-text);
+}
+
+
+.view-btn {
+    background: transparent;
+    color: var(--yasmina-primary);
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.view-btn:hover {
+    color: var(--yasmina-primary-hover);
+}
+
+
+.policies-loading,
+.empty-policies {
+    text-align: center;
+    padding: 45px 20px;
+    color: var(--color-text-secondary);
+}
+
+.empty-icon {
+    font-size: 35px;
+    color: var(--yasmina-primary);
+    margin-bottom: 12px;
+}
+
+.empty-policies h3 {
+    color: var(--color-text);
+    margin-bottom: 8px;
+}
+
+.empty-policies p {
+    font-size: 14px;
+}
+
+.policies-error {
+    background: var(--color-error-background);
+    color: var(--color-danger);
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.pagination-btn {
+    padding: 9px 16px;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface);
+    color: var(--color-text);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.pagination-btn:hover:not(:disabled) {
+    border-color: var(--yasmina-primary);
+    color: var(--yasmina-primary);
+}
+
+.pagination-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.page-info {
+    color: var(--color-text-secondary);
+    font-size: 14px;
+}
+
+
+
+@media (max-width: 768px) {
+    .policies-header {
+        padding: 25px;
+    }
+
+    .policies-content {
+        padding: 20px;
+    }
+
+    .filters-form {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .filter-group,
+    .search-group {
+        width: 100%;
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+
+    .pagination {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .policies-header h1 {
+        font-size: 23px;
+    }
+
+    .pagination-btn {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .page-info {
+        font-size: 12px;
+    }
+}

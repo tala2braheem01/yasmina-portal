@@ -1,0 +1,207 @@
+
+.agency-report-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+.report-header {
+    background: linear-gradient(
+        135deg,
+        var(--yasmina-primary),
+        var(--yasmina-primary-hover)
+    );
+    color: var(--color-surface);
+    padding: 35px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+}
+
+.report-header .report-sub {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.report-header h1 {
+    color:var(--color-surface);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.report-header p:last-child {
+    color: var(--color-surface);
+    opacity: 0.9;
+    font-size: 16px;
+    margin: 0;
+}
+
+
+
+.report-content {
+    padding: 30px;
+}
+
+.report-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.report-title h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.report-title p {
+    color: var(--color-text-secondary);
+}
+
+.agents-count {
+    background: var(--yasmina-primary-light);
+    color: var(--yasmina-primary);
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.report-table th {
+    background: var(--color-background);
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 16px;
+    border-bottom: 1px solid var(--color-border);
+    white-space: nowrap;
+}
+
+.report-table td {
+    padding: 18px 16px;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 14px;
+}
+
+.report-table tbody tr:hover {
+    background: var(--yasmina-primary-light);
+}
+
+.agent-name {
+    font-weight: 600;
+    color: var(--color-text);
+    white-space: nowrap;
+}
+
+.agent-email {
+    color: var(--color-text-secondary);
+}
+
+.count-badge,
+.paid-badge {
+    display: inline-block;
+    min-width: 35px;
+    text-align: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.count-badge {
+    background: var(--color-neutral-badge-background);
+    color: var(--color-neutral-badge-text);
+}
+
+.paid-badge {
+    background: var(--color-success-light);
+    color: var(--color-success);
+}
+
+.premium-total {
+    font-weight: 600;
+    color: var(--yasmina-primary);
+    white-space: nowrap;
+}
+
+
+
+.empty-report {
+    text-align: center;
+    padding: 45px 20px;
+    color: var(--color-text-secondary);
+}
+
+.empty-icon {
+    font-size: 35px;
+    color: var(--yasmina-primary);
+    margin-bottom: 12px;
+}
+
+.empty-report h3 {
+    color: var(--color-text);
+    margin-bottom: 8px;
+}
+
+.empty-report p {
+    font-size: 14px;
+}
+
+
+
+.report-loading {
+    text-align: center;
+    padding: 40px;
+    color: var(--color-text-secondary);
+}
+
+.report-error {
+    background: var(--color-error-background);
+    color: var(--color-danger);
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+
+
+.report-actions {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+
+
+@media (max-width: 768px) {
+    .report-header {
+        padding: 25px;
+    }
+
+    .report-content {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .report-header h1 {
+        font-size: 23px;
+    }
+}
