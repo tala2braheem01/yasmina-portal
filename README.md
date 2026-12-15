@@ -128,6 +128,8 @@ The frontend communicates with the Laravel backend through its own REST API. Lar
 
 | GET    | `/api/addresses/lookup` | Find an address using its short code |
 | POST   | `/api/prices/compare`   | Compare insurance prices from different insurers |
+-- bonus
+| POST | `/api/policies/{policy}/documents` | Upload a supporting document for a policy |
 
 ### Policies
 
