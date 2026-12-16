@@ -203,3 +203,22 @@ During development, I used:
 ## Time Spent
 
 Approximately: 16 hour
+
+## Demo Videos
+[All Videos](https://drive.google.com/drive/folders/1scZs6CkDPPkwXoMyPt20kJP0tsqz6GhC?usp=drive_link)
+## Demo Videos
+
+1. **Agent – English Version**
+  ([[Watch Video]](https://drive.google.com/file/d/1BM_XePGnsyx_Mi4S1QZwZcEUvRlB1k6B/view?usp=drive_link))
+
+2. **Manager – Arabic Version**
+   [Watch Video](https://drive.google.com/file/d/1xRcvbkj7edCafsUEoe8UO0AvCtjYWGEr/view?usp=drive_link)
+
+3. **Responsive Design**
+    [Watch Video](https://drive.google.com/file/d/1JLemN95YPs2AlJs72FL8B3IznJ6a4uAJ/view?usp=drive_link)
+
+4. **Validation**
+   [Watch Video](https://drive.google.com/file/d/1CbmDH6dKmEkAHKzRqJAxF5LvdeZ-myWh/view?usp=drive_link)
+
+5. **Bonus- Upload Document**
+   [Watch Video][(https://drive.google.com/file/d/1CbmDH6dKmEkAHKzRqJAxF5LvdeZ-myWh/view?usp=drive_link)](https://drive.google.com/file/d/15nmJftT-dIA7fkdXj5UD0fUvheQ2a3vJ/view?usp=drive_link)
